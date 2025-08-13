@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="button" value="click me" onclick="fun()">
+    <h2 id="res"></h2>
+    <script> 
+        function fun(){
+        let a = prompt("Enter First number: ");
+        let b = prompt("Enter Second number: ");
+        let c = prompt("Enter Third number: ");
+        if(a>b && a>c){
+            document.getElementById("res").innerHTML="a is the largest number."
+        }
+        else if(b>c){
+            document.getElementById("res").innerHTML="b is the largest number."
+        }
+        else{
+            document.getElementById("res").innerHTML="c is the largest number."
+        }
+        }
+    </script>
+</body>
+</html>
